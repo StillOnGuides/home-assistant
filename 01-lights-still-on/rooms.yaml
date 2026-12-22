@@ -1,0 +1,25 @@
+type: vertical-stack
+cards:
+  - type: entity-filter
+    entities:
+      - light.living_room_lights
+      - light.bedroom_lights
+    conditions:
+      - condition: state
+        state: "on"
+    show_empty: false
+    card:
+      type: entities
+      title: Lights still on
+      show_header_toggle: true
+  - type: entity-filter
+    entities:
+      - entity: fan.bedroom_fan
+        name: Turn on bedroom fan
+    conditions:
+      - condition: state
+        state: "off"
+    show_empty: false
+    card:
+      type: entities
+      show_header_toggle: false

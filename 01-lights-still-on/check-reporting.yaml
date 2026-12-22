@@ -1,0 +1,14 @@
+type: markdown
+show_empty: false
+content: |-
+  {% set rooms = ['light.living_room_lights', 'light.bedroom_lights'] %}
+  {% for room in rooms %}
+    {% set bulbs = state_attr(room, 'entity_id') %}
+    {% if not bulbs %}
+  - Check the group `{{ room }}`
+    {% else %}
+      {% for bulb in bulbs if not has_value(bulb) %}
+  - No reading from **{{ state_attr(bulb, 'friendly_name') or bulb }}**
+      {% endfor %}
+    {% endif %}
+  {% endfor %}

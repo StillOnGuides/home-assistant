@@ -1,0 +1,14 @@
+alias: Bedtime lamps off
+triggers:
+  - trigger: time
+    at: "23:00:00"
+conditions:
+  - condition: state
+    entity_id: binary_sensor.living_room_occupancy
+    state: "off"
+actions:
+  - action: light.turn_off
+    target:
+      entity_id:
+        - light.floor_lamp
+        - light.bar_lamp

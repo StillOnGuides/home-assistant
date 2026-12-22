@@ -1,0 +1,33 @@
+Bedtime glass:
+  ha-card-border-radius: 20px
+  ha-card-backdrop-filter: blur(18px)
+  ha-card-box-shadow: 0 10px 28px rgb(0 0 0 / 14%)
+  modes:
+    dark:
+      lovelace-background: >-
+        radial-gradient(ellipse at 12% 0%, #49152d, transparent 55%),
+        radial-gradient(ellipse at 90% 98%, #271023, transparent 52%),
+        #07070b
+      ha-card-background: rgb(20 17 24 / 84%)
+      ha-card-border-color: rgb(255 176 214 / 19%)
+      primary-text-color: "#fff8fc"
+      secondary-text-color: "#cec3ce"
+      primary-color: "#ff88bb"
+      accent-color: "#ff88bb"
+      text-primary-color: "#230919"
+      state-light-active-color: "#ff88bb"
+      state-fan-active-color: "#ffb7d8"
+    light:
+      lovelace-background: >-
+        radial-gradient(ellipse at 12% 0%, #ffc8dc, transparent 55%),
+        radial-gradient(ellipse at 90% 98%, #eadbed, transparent 52%),
+        #fcf6fa
+      ha-card-background: rgb(255 255 255 / 84%)
+      ha-card-border-color: rgb(108 43 75 / 18%)
+      primary-text-color: "#221321"
+      secondary-text-color: "#594254"
+      primary-color: "#a21c56"
+      accent-color: "#a21c56"
+      text-primary-color: "#ffffff"
+      state-light-active-color: "#a21c56"
+      state-fan-active-color: "#923663"

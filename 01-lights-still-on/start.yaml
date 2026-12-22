@@ -1,0 +1,13 @@
+type: entity-filter
+entities:
+  - light.floor_lamp
+  - light.bar_lamp
+  - light.flood_light
+conditions:
+  - condition: state
+    state: "on"
+show_empty: false
+card:
+  type: entities
+  title: Still on
+  show_header_toggle: false
