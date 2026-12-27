@@ -1,0 +1,15 @@
+type: gauge
+entity: sensor.battery_level
+name: Home battery
+min: 0
+max: 100
+needle: true
+segments:
+- from: 0
+  color: '#e55875'
+- from: 20
+  color: '#4bcdb4'
+- from: 80
+  color: '#65d68a'
+grid_options:
+  columns: 6

@@ -1,0 +1,71 @@
+views:
+- title: Home
+  type: sections
+  max_columns: 2
+  sections:
+  - type: grid
+    cards:
+    - type: markdown
+      title: Before you go
+      content: |-
+        {% set contacts = [
+          'binary_sensor.kitchen_window',
+          'binary_sensor.back_door',
+          'binary_sensor.office_window'
+        ] %}
+        {% set ns = namespace(count=0) %}
+        {% for id in contacts %}
+          {% set reading = states(id) %}
+          {% if reading != 'off' %}
+            {% set ns.count = ns.count + 1 %}
+            {% set name = state_attr(id, 'friendly_name') or id %}
+            {% if reading == 'on' %}
+        <ha-alert alert-type="warning">**{{ name | e }}** · Open</ha-alert>
+
+            {% else %}
+        <ha-alert alert-type="error">**{{ name | e }}** · No reading ({{ reading | e }})</ha-alert>
+
+            {% endif %}
+          {% endif %}
+        {% endfor %}
+        {% if not contacts %}
+        <ha-alert alert-type="error">Add a contact to check.</ha-alert>
+        {% elif ns.count == 0 %}
+        <ha-alert alert-type="success">All listed contacts report closed.</ha-alert>
+        {% endif %}
+      grid_options:
+        columns: 12
+    - type: heading
+      heading: Lights
+      icon: mdi:lightbulb-outline
+      heading_style: title
+    - type: tile
+      entity: light.sofa_lamp
+      grid_options:
+        columns: 6
+      color: amber
+      vertical: true
+    - type: tile
+      entity: light.desk_lamp
+      grid_options:
+        columns: 6
+      color: pink
+      vertical: true
+  - type: grid
+    cards:
+    - type: heading
+      heading: Doors & windows
+      icon: mdi:door
+      heading_style: title
+    - type: tile
+      entity: binary_sensor.kitchen_window
+      grid_options:
+        columns: 12
+    - type: tile
+      entity: binary_sensor.back_door
+      grid_options:
+        columns: 12
+    - type: tile
+      entity: binary_sensor.office_window
+      grid_options:
+        columns: 12

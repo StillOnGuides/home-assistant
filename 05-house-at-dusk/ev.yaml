@@ -1,0 +1,6 @@
+type: tile
+entity: sensor.ev_power
+grid_options:
+  columns: 12
+name: EV charging power
+icon: mdi:ev-station

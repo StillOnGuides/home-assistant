@@ -1,5 +1,13 @@
 # Still On • Home Assistant tutorials
 
+## House at dusk
+
+[Download the dashboard and prompts](https://github.com/StillOnGuides/home-assistant/raw/refs/heads/main/downloads/House-at-dusk.zip) · [Read the setup guide](05-house-at-dusk/README.md)
+
+Tap the lamp in the illustration, check which windows are open and see whether you’re buying or exporting power. Pick the full dashboard, skip energy, or install a single card. The finished dashboard works without an AI account.
+
+## Bedtime checklist
+
 [Bedtime checklist by room](01-lights-still-on/README.md#bedtime-checklist-by-room) · [Missing readings](01-lights-still-on/README.md#optional-warning-for-missing-readings) · [Individual lights walkthrough](01-lights-still-on/README.md#follow-along-with-individual-lights) · [Optional glass theme](01-lights-still-on/README.md#optional-glass-styling)
 
 Try the individual lights walkthrough in the [Home Assistant demo](https://demo.home-assistant.io/). The room helpers and optional theme need your own installation. Check the sample light and fan IDs against your own before saving at home.

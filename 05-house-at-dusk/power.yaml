@@ -1,0 +1,21 @@
+type: markdown
+content: |
+  {% set reading = states('sensor.grid_power') | trim %}
+  {% set unit = state_attr('sensor.grid_power', 'unit_of_measurement') %}
+  {% if unit != 'kW' or not is_number(reading) %}
+  # No grid reading
+
+  The sensor needs to report a number in kW.
+  {% elif reading | float > 0 %}
+  # <ha-icon icon="mdi:transmission-tower-import"></ha-icon> Importing {{ reading.lstrip('+') }} kW
+
+  Your home is drawing power from the grid.
+  {% elif reading | float < 0 %}
+  # <ha-icon icon="mdi:transmission-tower-export"></ha-icon> Exporting {{ reading.lstrip('-') }} kW
+
+  Your home is sending power to the grid.
+  {% else %}
+  # Balanced
+
+  Net grid power is zero.
+  {% endif %}

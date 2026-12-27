@@ -1,0 +1,15 @@
+type: gauge
+entity: sensor.solar_power
+name: Solar now
+min: 0
+max: 8
+needle: true
+segments:
+- from: 0
+  color: '#936c52'
+- from: 1
+  color: '#ffae42'
+- from: 4
+  color: '#ffcf5e'
+grid_options:
+  columns: 6
