@@ -1,5 +1,11 @@
 # Still On • Home Assistant tutorials
 
+## A new look for Home Assistant
+
+[Setup guide](03-give-it-a-new-look/README.md) · [Theme file](03-give-it-a-new-look/still-on-glass.yaml) · [More colors](03-give-it-a-new-look/more-colors.yaml)
+
+Add one file to change the colors, cards, menus and background across Home Assistant. It comes in pink, ocean, forest and ember, with a daytime version of each, and you can take it off again at any time.
+
 ## House at dusk
 
 [Download the dashboard and prompts](https://github.com/StillOnGuides/home-assistant/raw/refs/heads/main/downloads/House-at-dusk.zip) · [Read the setup guide](05-house-at-dusk/README.md)

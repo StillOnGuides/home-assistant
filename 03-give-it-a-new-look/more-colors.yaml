@@ -1,0 +1,161 @@
+Still On glass ocean:
+  # Shape of every card
+  ha-card-border-radius: 22px
+  ha-card-backdrop-filter: blur(16px)
+
+  # Lights, switches and fans that are on
+  accent-color: var(--primary-color)
+  state-light-active-color: var(--primary-color)
+  state-switch-active-color: var(--primary-color)
+  state-fan-active-color: var(--primary-color)
+
+  modes:
+    dark:
+      # Main color
+      primary-color: "#5ad1ff"
+      # Behind the cards
+      lovelace-background: >-
+        radial-gradient(at 8% 0%, #0c4766 0%, transparent 48%),
+        radial-gradient(at 96% 12%, #1d2f7a 0%, transparent 46%),
+        radial-gradient(at 70% 105%, #0b4b53 0%, transparent 50%),
+        #070d14
+      # The glass
+      ha-card-background: rgb(255 255 255 / 9%)
+      ha-card-border-color: rgb(255 255 255 / 16%)
+      ha-card-box-shadow: 0 8px 28px rgb(0 0 0 / 30%)
+      # Text
+      primary-text-color: "#f3fbff"
+      secondary-text-color: "#c4d5df"
+      # Menus, sidebar and top bar
+      card-background-color: "#12202b"
+      primary-background-color: "#0a131b"
+      sidebar-background-color: "#0d1922"
+      app-header-background-color: "#0d1922"
+      app-header-edit-background-color: "#1b3a52"
+
+    light:
+      primary-color: "#00629b"
+      lovelace-background: >-
+        radial-gradient(at 8% 0%, #b9e6ff 0%, transparent 48%),
+        radial-gradient(at 96% 12%, #cfdcff 0%, transparent 46%),
+        radial-gradient(at 70% 105%, #c4f2ee 0%, transparent 50%),
+        #f3fafd
+      ha-card-background: rgb(255 255 255 / 62%)
+      ha-card-border-color: rgb(255 255 255 / 85%)
+      ha-card-box-shadow: 0 8px 28px rgb(20 70 100 / 14%)
+      primary-text-color: "#0f1f29"
+      secondary-text-color: "#425866"
+      card-background-color: "#ffffff"
+      primary-background-color: "#f3fafd"
+      sidebar-background-color: "#f8fdff"
+      app-header-background-color: "#f8fdff"
+      app-header-edit-background-color: "#d3ebf7"
+      app-header-edit-text-color: "#0f1f29"
+
+Still On glass forest:
+  # Shape of every card
+  ha-card-border-radius: 22px
+  ha-card-backdrop-filter: blur(16px)
+
+  # Lights, switches and fans that are on
+  accent-color: var(--primary-color)
+  state-light-active-color: var(--primary-color)
+  state-switch-active-color: var(--primary-color)
+  state-fan-active-color: var(--primary-color)
+
+  modes:
+    dark:
+      # Main color
+      primary-color: "#8ee39b"
+      # Behind the cards
+      lovelace-background: >-
+        radial-gradient(at 8% 0%, #1d5636 0%, transparent 48%),
+        radial-gradient(at 96% 12%, #11485a 0%, transparent 46%),
+        radial-gradient(at 70% 105%, #4a4a12 0%, transparent 50%),
+        #080e0a
+      # The glass
+      ha-card-background: rgb(255 255 255 / 9%)
+      ha-card-border-color: rgb(255 255 255 / 16%)
+      ha-card-box-shadow: 0 8px 28px rgb(0 0 0 / 30%)
+      # Text
+      primary-text-color: "#f6fff7"
+      secondary-text-color: "#c9d8cc"
+      # Menus, sidebar and top bar
+      card-background-color: "#15231a"
+      primary-background-color: "#0c1510"
+      sidebar-background-color: "#101c15"
+      app-header-background-color: "#101c15"
+      app-header-edit-background-color: "#254532"
+
+    light:
+      primary-color: "#23713a"
+      lovelace-background: >-
+        radial-gradient(at 8% 0%, #c4f0cd 0%, transparent 48%),
+        radial-gradient(at 96% 12%, #c5e9ef 0%, transparent 46%),
+        radial-gradient(at 70% 105%, #eeefc0 0%, transparent 50%),
+        #f5fbf6
+      ha-card-background: rgb(255 255 255 / 62%)
+      ha-card-border-color: rgb(255 255 255 / 85%)
+      ha-card-box-shadow: 0 8px 28px rgb(30 80 50 / 14%)
+      primary-text-color: "#122016"
+      secondary-text-color: "#44584a"
+      card-background-color: "#ffffff"
+      primary-background-color: "#f5fbf6"
+      sidebar-background-color: "#f9fefa"
+      app-header-background-color: "#f9fefa"
+      app-header-edit-background-color: "#d6efdc"
+      app-header-edit-text-color: "#122016"
+
+Still On glass ember:
+  # Shape of every card
+  ha-card-border-radius: 22px
+  ha-card-backdrop-filter: blur(16px)
+
+  # Lights, switches and fans that are on
+  accent-color: var(--primary-color)
+  state-light-active-color: var(--primary-color)
+  state-switch-active-color: var(--primary-color)
+  state-fan-active-color: var(--primary-color)
+
+  modes:
+    dark:
+      # Main color
+      primary-color: "#ffb057"
+      # Behind the cards
+      lovelace-background: >-
+        radial-gradient(at 8% 0%, #662710 0%, transparent 48%),
+        radial-gradient(at 96% 12%, #57203f 0%, transparent 46%),
+        radial-gradient(at 70% 105%, #54390a 0%, transparent 50%),
+        #110a07
+      # The glass
+      ha-card-background: rgb(255 255 255 / 9%)
+      ha-card-border-color: rgb(255 255 255 / 16%)
+      ha-card-box-shadow: 0 8px 28px rgb(0 0 0 / 30%)
+      # Text
+      primary-text-color: "#fffaf4"
+      secondary-text-color: "#dfcfc3"
+      # Menus, sidebar and top bar
+      card-background-color: "#271a14"
+      primary-background-color: "#17100c"
+      sidebar-background-color: "#1e1510"
+      app-header-background-color: "#1e1510"
+      app-header-edit-background-color: "#4a2d1d"
+
+    light:
+      primary-color: "#a24a00"
+      lovelace-background: >-
+        radial-gradient(at 8% 0%, #ffd9b8 0%, transparent 48%),
+        radial-gradient(at 96% 12%, #ffd0d8 0%, transparent 46%),
+        radial-gradient(at 70% 105%, #fff0b8 0%, transparent 50%),
+        #fef9f4
+      ha-card-background: rgb(255 255 255 / 62%)
+      ha-card-border-color: rgb(255 255 255 / 85%)
+      ha-card-box-shadow: 0 8px 28px rgb(110 60 20 / 14%)
+      primary-text-color: "#27160c"
+      secondary-text-color: "#64503f"
+      card-background-color: "#ffffff"
+      primary-background-color: "#fef9f4"
+      sidebar-background-color: "#fffcf8"
+      app-header-background-color: "#fffcf8"
+      app-header-edit-background-color: "#f9e2cd"
+      app-header-edit-text-color: "#27160c"
