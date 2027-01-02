@@ -1,5 +1,11 @@
 # Still On • Home Assistant tutorials
 
+## Daily battery check
+
+[Setup guide](04-battery-check/README.md) · [Automation file](04-battery-check/battery-check.yaml)
+
+Get one daily reminder inside Home Assistant that lists every battery sensor at or below 20%, including ones that were already low. You can change the time and the cutoff.
+
 ## A new look for Home Assistant
 
 [Setup guide](03-give-it-a-new-look/README.md) · [Theme file](03-give-it-a-new-look/still-on-glass.yaml) · [More colors](03-give-it-a-new-look/more-colors.yaml)
