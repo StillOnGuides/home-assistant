@@ -1,0 +1,35 @@
+alias: Daily battery check
+description: Check battery percentages, including sensors already low.
+triggers:
+  - trigger: time
+    at: "09:00:00"
+actions:
+  - variables:
+      cutoff: 20
+  - variables:
+      report: >-
+        {% set rows = namespace(items=[]) %}
+        {% for s in states.sensor
+           if s.attributes.get('device_class') == 'battery'
+           and s.attributes.get('unit_of_measurement') == '%' %}
+          {% if not is_number(s.state) or not 0 <= s.state | float <= 100 %}
+            {% set rows.items = rows.items + [s.name ~ ' • Check reading'] %}
+          {% elif s.state | float <= cutoff %}
+            {% set rows.items = rows.items + [s.name ~ ' • ' ~ (s.state | float | round(2)) ~ '%'] %}
+          {% endif %}
+        {% endfor %}
+        {{ rows.items | sort }}
+  - if:
+      - condition: template
+        value_template: "{{ report | count > 0 }}"
+    then:
+      - action: persistent_notification.create
+        data:
+          notification_id: still_on_daily_battery_check
+          title: Battery check
+          message: "{{ report | join('\n\n') }}"
+    else:
+      - action: persistent_notification.dismiss
+        data:
+          notification_id: still_on_daily_battery_check
+mode: single
